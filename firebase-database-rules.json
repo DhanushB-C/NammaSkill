@@ -1,0 +1,50 @@
+{
+  "rules": {
+    "batches": {
+      ".read": "auth != null",
+      ".write": "auth != null && root.child('admins').child(auth.uid).exists()",
+      "$batchId": {
+        ".validate": "newData.hasChildren(['tradeName','centerName','district','durationMonths','totalSeats'])"
+      }
+    },
+    "centers": {
+      ".read": "auth != null",
+      ".write": "auth != null && root.child('admins').child(auth.uid).exists()"
+    },
+    "trades": {
+      ".read": "auth != null",
+      ".write": "auth != null && root.child('super_admins').child(auth.uid).exists()"
+    },
+    "users": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid"
+      }
+    },
+    "applications": {
+      ".read": "auth != null && root.child('admins').child(auth.uid).exists()",
+      "$appId": {
+        ".read": "auth != null && data.child('candidateId').val() === auth.uid",
+        ".write": "auth != null && (!data.exists() && newData.child('candidateId').val() === auth.uid)"
+      }
+    },
+    "interest_pings": {
+      ".read": "auth != null && root.child('admins').child(auth.uid).exists()",
+      "$pingId": {
+        ".write": "auth != null"
+      }
+    },
+    "success_stories": {
+      ".read": true,
+      ".write": "auth != null && root.child('super_admins').child(auth.uid).exists()"
+    },
+    "admins": {
+      ".read": false,
+      ".write": false
+    },
+    "super_admins": {
+      ".read": false,
+      ".write": false
+    }
+  }
+}

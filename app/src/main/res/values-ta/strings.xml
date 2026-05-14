@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">நம்ம திறன்</string>
+    <string name="home_title">உங்கள் திறனை கண்டுபிடிக்கவும்</string>
+    <string name="explore_all_courses">அனைத்து படிப்புகளையும் காண்க</string>
+    <string name="find_near_me">அருகிலுள்ள மையம் கண்டுபிடி</string>
+    <string name="ai_recommendations">AI பரிந்துரைகள்</string>
+    <string name="featured_batches">சிறப்புத் தொகுப்புகள்</string>
+    <string name="success_stories">வெற்றிக் கதைகள்</string>
+    <string name="courses_title">அனைத்து படிப்புகள்</string>
+    <string name="filter">வடிகட்டி</string>
+    <string name="apply_now">இப்போது விண்ணப்பிக்கவும்</string>
+    <string name="request_callback">கால்பேக் கோரவும்</string>
+    <string name="generate_ai_summary">AI சுயவிவர சுருக்கம் உருவாக்கவும்</string>
+    <string name="application_submitted">விண்ணப்பம் வெற்றிகரமாக சமர்ப்பிக்கப்பட்டது!</string>
+    <string name="map_title">அருகிலுள்ள மையங்கள்</string>
+    <string name="stories_title">வெற்றிக் கதைகள்</string>
+    <string name="profile_title">எனது சுயவிவரம்</string>
+    <string name="language">மொழி</string>
+    <string name="nav_home">முகப்பு</string>
+    <string name="nav_courses">படிப்புகள்</string>
+    <string name="nav_map">வரைபடம்</string>
+    <string name="nav_stories">கதைகள்</string>
+    <string name="nav_profile">சுயவிவரம்</string>
+    <string name="short_term">குறுகிய கால (1–3 மாதங்கள்)</string>
+    <string name="long_term">நீண்ட கால (4–12 மாதங்கள்)</string>
+    <string name="available_only">கிடைக்கக்கூடியவை மட்டும்</string>
+    <string name="apply_title">படிப்பிற்கு விண்ணப்பிக்கவும்</string>
+
+    <string-array name="lang_options">
+        <item>English</item>
+        <item>हिन्दी</item>
+        <item>ಕನ್ನಡ</item>
+        <item>தமிழ்</item>
+        <item>తెలుగు</item>
+    </string-array>
+</resources>

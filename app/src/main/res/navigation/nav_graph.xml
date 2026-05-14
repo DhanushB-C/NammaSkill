@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <!-- Home -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.nammaskill.ui.home.HomeFragment"
+        android:label="Home">
+        <action
+            android:id="@+id/action_home_to_courses"
+            app:destination="@id/coursesFragment" />
+        <action
+            android:id="@+id/action_home_to_courseDetail"
+            app:destination="@id/courseDetailFragment" />
+        <action
+            android:id="@+id/action_home_to_map"
+            app:destination="@id/mapFragment" />
+        <action
+            android:id="@+id/action_home_to_recommendations"
+            app:destination="@id/recommendationsFragment" />
+        <action
+            android:id="@+id/action_home_to_storyDetail"
+            app:destination="@id/storyDetailFragment" />
+    </fragment>
+
+    <!-- Courses List -->
+    <fragment
+        android:id="@+id/coursesFragment"
+        android:name="com.nammaskill.ui.courses.CoursesFragment"
+        android:label="Courses">
+        <action
+            android:id="@+id/action_courses_to_courseDetail"
+            app:destination="@id/courseDetailFragment" />
+    </fragment>
+
+    <!-- Course Detail -->
+    <fragment
+        android:id="@+id/courseDetailFragment"
+        android:name="com.nammaskill.ui.courses.CourseDetailFragment"
+        android:label="Course Detail">
+        <argument
+            android:name="batch"
+            app:argType="com.nammaskill.data.model.CourseBatch"
+            app:nullable="true" />
+        <argument
+            android:name="batchId"
+            app:argType="string"
+            android:defaultValue="@null"
+            app:nullable="true" />
+    </fragment>
+
+    <!-- Map -->
+    <fragment
+        android:id="@+id/mapFragment"
+        android:name="com.nammaskill.ui.home.MapFragment"
+        android:label="Map" />
+
+    <!-- Stories -->
+    <fragment
+        android:id="@+id/storiesFragment"
+        android:name="com.nammaskill.ui.stories.StoriesFragment"
+        android:label="Stories">
+        <action
+            android:id="@+id/action_stories_to_detail"
+            app:destination="@id/storyDetailFragment" />
+    </fragment>
+
+    <!-- Story Detail -->
+    <fragment
+        android:id="@+id/storyDetailFragment"
+        android:name="com.nammaskill.ui.stories.StoryDetailFragment"
+        android:label="Story Detail">
+        <argument
+            android:name="storyId"
+            app:argType="string" />
+    </fragment>
+
+    <!-- Profile -->
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.nammaskill.ui.profile.ProfileFragment"
+        android:label="Profile" />
+
+    <!-- AI Recommendations -->
+    <fragment
+        android:id="@+id/recommendationsFragment"
+        android:name="com.nammaskill.ui.courses.RecommendationsFragment"
+        android:label="AI Recommendations" />
+
+</navigation>

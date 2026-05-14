@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">नम्मा स्किल</string>
+    <string name="home_title">अपना कौशल खोजें</string>
+    <string name="explore_all_courses">सभी कोर्स देखें</string>
+    <string name="find_near_me">नज़दीकी केंद्र खोजें</string>
+    <string name="ai_recommendations">AI सुझाव</string>
+    <string name="featured_batches">विशेष बैच</string>
+    <string name="success_stories">सफलता की कहानियाँ</string>
+    <string name="courses_title">सभी कोर्स</string>
+    <string name="filter">फ़िल्टर</string>
+    <string name="apply_now">अभी आवेदन करें</string>
+    <string name="request_callback">कॉलबैक अनुरोध करें</string>
+    <string name="generate_ai_summary">AI प्रोफ़ाइल सारांश बनाएं</string>
+    <string name="application_submitted">आवेदन सफलतापूर्वक जमा हो गया!</string>
+    <string name="map_title">नज़दीकी केंद्र</string>
+    <string name="stories_title">सफलता की कहानियाँ</string>
+    <string name="profile_title">मेरी प्रोफ़ाइल</string>
+    <string name="language">भाषा</string>
+    <string name="nav_home">होम</string>
+    <string name="nav_courses">कोर्स</string>
+    <string name="nav_map">नक्शा</string>
+    <string name="nav_stories">कहानियाँ</string>
+    <string name="nav_profile">प्रोफ़ाइल</string>
+    <string name="short_term">अल्पकालिक (1–3 महीने)</string>
+    <string name="long_term">दीर्घकालिक (4–12 महीने)</string>
+    <string name="available_only">केवल उपलब्ध दिखाएं</string>
+    <string name="apply_title">कोर्स के लिए आवेदन करें</string>
+
+    <string-array name="lang_options">
+        <item>English</item>
+        <item>हिन्दी</item>
+        <item>ಕನ್ನಡ</item>
+        <item>தமிழ்</item>
+        <item>తెలుగు</item>
+    </string-array>
+</resources>

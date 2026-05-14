@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Namma Skill</string>
+    <string name="default_notification_channel_id">namma_skill_batches</string>
+    <string name="google_maps_key">YOUR_GOOGLE_MAPS_API_KEY</string>
+
+    <!-- Home -->
+    <string name="home_title">Find Your Skill</string>
+    <string name="explore_all_courses">Explore All Courses</string>
+    <string name="find_near_me">Find Near Me</string>
+    <string name="ai_recommendations">AI Recommendations</string>
+    <string name="featured_batches">Featured Batches</string>
+    <string name="success_stories">Success Stories</string>
+
+    <!-- Courses -->
+    <string name="courses_title">All Courses</string>
+    <string name="filter">Filter</string>
+    <string name="result_count">%d courses found</string>
+    <string name="no_courses_found">No courses match your criteria</string>
+    <string name="short_term">Short Term (1–3 months)</string>
+    <string name="long_term">Long Term (4–12 months)</string>
+    <string name="available_only">Show available only</string>
+
+    <!-- Apply -->
+    <string name="apply_title">Apply for Course</string>
+    <string name="generate_ai_summary">Generate AI Profile Summary</string>
+    <string name="apply_now">Apply Now</string>
+    <string name="request_callback">Request Callback</string>
+    <string name="application_submitted">Application Submitted!</string>
+    <string name="application_id_label">Application ID</string>
+
+    <!-- Map -->
+    <string name="map_title">Nearby Centers</string>
+    <string name="my_location">My Location</string>
+    <string name="centers_found">%d centers found nearby</string>
+
+    <!-- Stories -->
+    <string name="stories_title">Success Stories</string>
+
+    <!-- Admin -->
+    <string name="admin_title">Admin Portal</string>
+    <string name="post_new_batch">Post New Batch</string>
+    <string name="edit_batch">Edit Batch</string>
+    <string name="delete_batch">Delete Batch</string>
+    <string name="trade_name">Trade Name</string>
+    <string name="center_name">Center Name</string>
+    <string name="district">District</string>
+    <string name="duration_months">Duration (months)</string>
+    <string name="total_seats">Total Seats</string>
+    <string name="eligibility">Eligibility</string>
+
+    <!-- Profile -->
+    <string name="profile_title">My Profile</string>
+    <string name="my_applications">My Applications</string>
+    <string name="trade_preferences">Trade Preferences</string>
+    <string name="notifications">Notifications</string>
+    <string name="language">Language</string>
+
+    <!-- Languages -->
+    <string name="lang_english">English</string>
+    <string name="lang_hindi">हिन्दी</string>
+    <string name="lang_kannada">ಕನ್ನಡ</string>
+    <string name="lang_tamil">தமிழ்</string>
+    <string name="lang_telugu">తెలుగు</string>
+
+    <string-array name="lang_options">
+        <item>English</item>
+        <item>Hindi</item>
+        <item>Kannada</item>
+        <item>Tamil</item>
+        <item>Telugu</item>
+    </string-array>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_courses">Courses</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_stories">Stories</string>
+    <string name="nav_profile">Profile</string>
+
+    <string-array name="districts_karnataka">
+        <item>All Districts</item>
+        <item>Bagalkot</item>
+        <item>Ballari</item>
+        <item>Belagavi</item>
+        <item>Bengaluru Rural</item>
+        <item>Bengaluru Urban</item>
+        <item>Bidar</item>
+        <item>Chamarajanagar</item>
+        <item>Chikkaballapur</item>
+        <item>Chikkamagaluru</item>
+        <item>Chitradurga</item>
+        <item>Dakshina Kannada</item>
+        <item>Davanagere</item>
+        <item>Dharwad</item>
+        <item>Gadag</item>
+        <item>Hassan</item>
+        <item>Haveri</item>
+        <item>Kalaburagi</item>
+        <item>Kodagu</item>
+        <item>Kolar</item>
+        <item>Koppal</item>
+        <item>Mandya</item>
+        <item>Mysuru</item>
+        <item>Raichur</item>
+        <item>Ramanagara</item>
+        <item>Shivamogga</item>
+        <item>Tumakuru</item>
+        <item>Udupi</item>
+        <item>Uttara Kannada</item>
+        <item>Vijayapura</item>
+        <item>Yadgir</item>
+    </string-array>
+</resources>

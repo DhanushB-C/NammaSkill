@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ನಮ್ಮ ಸ್ಕಿಲ್</string>
+    <string name="home_title">ನಿಮ್ಮ ಕೌಶಲ್ಯ ಹುಡುಕಿ</string>
+    <string name="explore_all_courses">ಎಲ್ಲ ಕೋರ್ಸ್‌ಗಳನ್ನು ನೋಡಿ</string>
+    <string name="find_near_me">ಹತ್ತಿರದ ಕೇಂದ್ರ ಹುಡುಕಿ</string>
+    <string name="ai_recommendations">AI ಶಿಫಾರಸುಗಳು</string>
+    <string name="featured_batches">ವಿಶೇಷ ಬ್ಯಾಚ್‌ಗಳು</string>
+    <string name="success_stories">ಯಶಸ್ಸಿನ ಕಥೆಗಳು</string>
+    <string name="courses_title">ಎಲ್ಲ ಕೋರ್ಸ್‌ಗಳು</string>
+    <string name="filter">ಫಿಲ್ಟರ್</string>
+    <string name="apply_now">ಈಗ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ</string>
+    <string name="request_callback">ಕಾಲ್‌ಬ್ಯಾಕ್ ವಿನಂತಿಸಿ</string>
+    <string name="generate_ai_summary">AI ಪ್ರೊಫೈಲ್ ಸಾರಾಂಶ ರಚಿಸಿ</string>
+    <string name="application_submitted">ಅರ್ಜಿ ಯಶಸ್ವಿಯಾಗಿ ಸಲ್ಲಿಸಲಾಗಿದೆ!</string>
+    <string name="map_title">ಹತ್ತಿರದ ಕೇಂದ್ರಗಳು</string>
+    <string name="stories_title">ಯಶಸ್ಸಿನ ಕಥೆಗಳು</string>
+    <string name="profile_title">ನನ್ನ ಪ್ರೊಫೈಲ್</string>
+    <string name="language">ಭಾಷೆ</string>
+    <string name="nav_home">ಮುಖಪುಟ</string>
+    <string name="nav_courses">ಕೋರ್ಸ್‌ಗಳು</string>
+    <string name="nav_map">ನಕ್ಷೆ</string>
+    <string name="nav_stories">ಕಥೆಗಳು</string>
+    <string name="nav_profile">ಪ್ರೊಫೈಲ್</string>
+    <string name="short_term">ಅಲ್ಪಾವಧಿ (1–3 ತಿಂಗಳು)</string>
+    <string name="long_term">ದೀರ್ಘಾವಧಿ (4–12 ತಿಂಗಳು)</string>
+    <string name="available_only">ಲಭ್ಯವಿರುವುದನ್ನು ಮಾತ್ರ ತೋರಿಸಿ</string>
+    <string name="apply_title">ಕೋರ್ಸ್‌ಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ</string>
+
+    <string-array name="lang_options">
+        <item>English</item>
+        <item>हिन्दी</item>
+        <item>ಕನ್ನಡ</item>
+        <item>தமிழ்</item>
+        <item>తెలుగు</item>
+    </string-array>
+</resources>

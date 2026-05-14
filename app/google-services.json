@@ -1,0 +1,33 @@
+{
+  "_comment": "Replace this file with your actual google-services.json downloaded from Firebase Console.",
+  "_instructions": [
+    "1. Go to https://console.firebase.google.com",
+    "2. Create a project named 'namma-skill'",
+    "3. Add Android app with package: com.nammaskill",
+    "4. Download google-services.json",
+    "5. Replace this file with the downloaded one",
+    "6. Enable: Authentication (Phone), Realtime Database, Cloud Messaging, Storage"
+  ],
+  "project_info": {
+    "project_number": "YOUR_PROJECT_NUMBER",
+    "project_id": "namma-skill",
+    "storage_bucket": "namma-skill.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:YOUR_PROJECT_NUMBER:android:HASH",
+        "android_client_info": {
+          "package_name": "com.nammaskill"
+        }
+      },
+      "api_key": [{ "current_key": "YOUR_FIREBASE_API_KEY" }],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
